@@ -1,0 +1,8 @@
+gradio>=4.44.0
+tensorflow>=2.16.0
+scikit-learn>=1.5.0
+nltk>=3.8.1
+pandas>=2.2.0
+numpy>=1.26.0
+pillow>=10.3.0
+joblib>=1.4.0
